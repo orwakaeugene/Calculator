@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f172a;
+    color: #f8fafc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.calculator-card {
+    background-color: #1e293b;
+    width: 100%;
+    max-width: 400px;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    border: 1px solid #334155;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    color: #38bdf8;
+}
+
+.subtitle {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    margin-top: 4px;
+}
+
+/* Display Screen */
+.display-box {
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 16px;
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.display-box .label {
+    display: block;
+    font-size: 0.75rem;
+    color: #64748b;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+.display-box .result {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #f8fafc;
+    word-wrap: break-word;
+}
+
+/* Inputs */
+.input-group {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.field {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.field label {
+    font-size: 0.8rem;
+    color: #cbd5e1;
+    margin-bottom: 6px;
+}
+
+.field input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.field input:focus {
+    border-color: #38bdf8;
+}
+
+/* Buttons */
+.button-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.1s, background-color 0.2s;
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.op-btn {
+    background-color: #38bdf8;
+    color: #0f172a;
+}
+
+.op-btn:hover {
+    background-color: #7dd3fc;
+}
+
+.power-btn {
+    background-color: #818cf8;
+    color: #0f172a;
+}
+
+.power-btn:hover {
+    background-color: #a5b4fc;
+}
+
+.clear-btn {
+    background-color: #ef4444;
+    color: #ffffff;
+}
+
+.clear-btn:hover {
+    background-color: #f87171;
+}

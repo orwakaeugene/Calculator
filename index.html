@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eugine's Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator-card">
+        <header>
+            <h1>EUGINE'S CALCULATOR</h1>
+            <p class="subtitle">Web Front-End Edition</p>
+        </header>
+
+        <!-- Display Screen -->
+        <div class="display-box">
+            <span class="label">Result</span>
+            <div id="result-screen" class="result">0</div>
+        </div>
+
+        <!-- Number Inputs (Matches your C++ num1 & num2) -->
+        <div class="input-group">
+            <div class="field">
+                <label for="num1">1st Number</label>
+                <input type="number" id="num1" placeholder="Enter number..." step="any">
+            </div>
+
+            <div class="field">
+                <label for="num2">2nd Number</label>
+                <input type="number" id="num2" placeholder="Enter number..." step="any">
+            </div>
+        </div>
+
+        <!-- Operation Buttons (Matches your C++ menu) -->
+        <div class="button-grid">
+            <button type="button" class="btn op-btn" data-op="add">+ Add</button>
+            <button type="button" class="btn op-btn" data-op="subtract">− Subtract</button>
+            <button type="button" class="btn op-btn" data-op="multiply">× Multiply</button>
+            <button type="button" class="btn op-btn" data-op="divide">÷ Divide</button>
+            <button type="button" class="btn op-btn power-btn" data-op="power">xʸ Power</button>
+            <button type="button" class="btn clear-btn" id="clear-btn">Clear</button>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
